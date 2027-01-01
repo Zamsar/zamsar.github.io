@@ -1,0 +1,39 @@
+---
+---
+@import "{{ site.theme }}";
+
+.site-nav a {
+  display: inline-block;
+  margin-right: 14px;
+  padding: 4px 0;
+
+  &[aria-current="page"] {
+    color: #222;
+    font-weight: 700;
+  }
+}
+
+.post-meta {
+  margin-top: -12px;
+  font-size: 13px;
+}
+
+.post-summary {
+  margin-bottom: 32px;
+
+  h2 { margin-bottom: 16px; }
+  p:last-child { margin-bottom: 0; }
+}
+
+.post-nav {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e5e5;
+
+  p { margin-bottom: 8px; }
+}
+
+a:focus-visible {
+  outline: 2px solid #267CB9;
+  outline-offset: 2px;
+}

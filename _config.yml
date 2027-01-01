@@ -1,3 +1,27 @@
 theme: jekyll-theme-minimal
 title: Zamsar's Homepage
 description: Bookmark this to keep an eye on my project updates!
+url: https://zamsar.github.io
+lang: en-GB
+timezone: Europe/London
+author: Zamir Sarvari
+
+permalink: /posts/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
