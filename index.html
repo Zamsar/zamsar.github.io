@@ -1,13 +1,26 @@
 ---
 layout: default
 ---
-<h1>Posts</h1>
-{% for post in site.posts %}
-<article class="post-summary">
-  <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-  <p class="post-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time></p>
-  <p>{{ post.description | default: post.excerpt | strip_html }}</p>
-</article>
-{% else %}
-<p>No posts yet.</p>
-{% endfor %}
+<div class="hero">
+  <canvas id="clouds" aria-hidden="true"></canvas>
+  <div class="hero-text">
+    <h1>{{ site.title }}</h1>
+    <p>{{ site.description }}</p>
+  </div>
+</div>
+
+<section class="posts" aria-labelledby="posts-heading">
+  <h2 id="posts-heading">Posts</h2>
+  {% for post in site.posts %}
+  <article class="post-row">
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time>
+    <div>
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      <p>{{ post.description | default: post.excerpt | strip_html }}</p>
+    </div>
+  </article>
+  {% else %}
+  <p>No posts yet.</p>
+  {% endfor %}
+</section>
+<script src="{{ '/assets/js/clouds.js?v=' | append: site.github.build_revision | relative_url }}" defer></script>

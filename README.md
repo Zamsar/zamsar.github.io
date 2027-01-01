@@ -1,6 +1,6 @@
 # zamsar.github.io
 
-Source for <https://zamsar.github.io>, a Jekyll blog using the Minimal theme. GitHub Pages rebuilds the site on every push to `main`.
+Source for <https://zamsar.github.io>, a Jekyll blog with its own layouts and styles. GitHub Pages rebuilds the site on every push to `main`.
 
 ## Write a post
 
