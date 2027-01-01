@@ -41,14 +41,14 @@ h1, h2, h3 { line-height: 1.1; letter-spacing: -0.025em; text-wrap: balance; }
 }
 .site-header a { color: var(--text); text-decoration: none; }
 .site-header a:hover { color: var(--peach); }
-.site-header nav { display: flex; gap: 24px; }
+.site-header nav { display: flex; gap: 24px; margin-left: auto; }
 .site-header nav a { padding: 4px 0; border-bottom: 2px solid transparent; }
 .site-header nav a[aria-current="page"] { border-color: var(--peach); }
 .brand { padding: 4px 0; font-weight: 700; }
 
 .home .site-header { position: absolute; inset: 0 0 auto; z-index: 2; }
 .home .site-header nav {
-  margin-left: -18px;
+  margin-right: -18px;
   padding: 6px 18px;
   background: var(--bg);
   border-radius: 999px;
